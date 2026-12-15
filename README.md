@@ -2,7 +2,7 @@
 
 ### 🚀 Aspiring Java Full Stack Developer | ☁️ Learning Salesforce
 
-📍 Bangalore, India  |  🎓 BCA Graduate  |  💼 Open to work
+📍 Bangalore, India  |  🎓 BCA Graduate 2025 |  💼 Open to work
 
 ---
 
